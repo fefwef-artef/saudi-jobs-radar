@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T03:00:21.800Z",
+  "lastUpdated": "2026-12-18T10:08:54.155Z",
   "totals": {
     "total": 2,
     "new24h": 0,
@@ -24,12 +24,12 @@
   ],
   "sources": {
     "jsearch": {
-      "lastRun": "2026-12-17T23:14:42.664Z",
+      "lastRun": "2026-12-18T10:08:54.155Z",
       "lastCount": 0,
       "ok": true
     },
     "jooble": {
-      "lastRun": "2026-12-18T03:00:21.800Z",
+      "lastRun": "2026-12-18T10:08:54.155Z",
       "lastCount": 1,
       "ok": true
     }
